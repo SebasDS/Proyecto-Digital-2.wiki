@@ -1,0 +1,1 @@
+A continuación, se describe la documentación técnica para la realización del proyecto.
