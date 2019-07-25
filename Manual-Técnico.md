@@ -29,4 +29,4 @@ El primer paso para la configuración del periférico es dar cuenta de su reloj,
 
 ### Submodulo configuración
 
-En este modulo se realiza la configuración inicial del modulo DAC donde, teniendo en cuenta las estipulaciones del protocolo I2S, se tienen los siguientes parametros donde los cuales se traducen en pines físicos del modulo. De tal manera, se tiene el parametro flt = 0; 
+En este modulo se realiza la configuración inicial del modulo DAC donde, teniendo en cuenta las estipulaciones del protocolo I2S, se tienen los siguientes parametros donde los cuales se traducen en pines físicos del modulo. De tal manera, se tiene el parametro flt, que es el selector de filtro que trabaja en latencia normal (en bajo) y latencia baja (en alto) donde se usa la latencia normal, para la cual se implementa el pin en 0. El siguiente parametro, dmp, es un énfasis de control en frecuencia de 44.1KHz, el cual se deja desactivado teniendo en cuenta que la frecuencia puede variar.
