@@ -20,3 +20,13 @@ Para el GPIO ...
 ## I2S
 
 El modulo DAC para el audio se controla a partir del protocolo I2S y se le envían datos por medio del Software. Específicamente, el modulo de audio es un decodificador PCM5102 con sonido estéreo y funcionamiento en 16,24 o 32 bits. El funcionamiento de este periférico se divide en varios submodulos, los cuales se listan a continuación. También es pertinente resaltar la importancia de haber consultado el datasheet del I2S para tener cierta familiaridad con el funcionamiento del código y cómo se lleva a cabo la descripción de Hardware y el envío de datos por software.
+
+
+### Submodulo Clock
+
+El primer paso para la configuración del periférico es dar cuenta de su reloj, que se ve reflejado en los pines físicos del modulo. Los párametros del Clock son un contador, que debe llegar hasta cierto máximo; un nivel de ciclo, que determina cuándo el clock cambia de estado, siempre que este nivel sea menor que el contador; y finalmente, un fase que que invierte el reloj si está en alto, aunque su estado normal es bajo (0).
+
+
+### Submodulo configuración
+
+En este modulo se realiza la configuración inicial del modulo DAC donde, teniendo en cuenta las estipulaciones del protocolo I2S, se tienen los siguientes parametros donde los cuales se traducen en pines físicos del modulo. De tal manera, se tiene el parametro flt = 0; 
