@@ -30,3 +30,8 @@ El primer paso para la configuración del periférico es dar cuenta de su reloj,
 ### Submodulo Configuración
 
 En este modulo se realiza la configuración inicial del modulo DAC donde, teniendo en cuenta las estipulaciones del protocolo I2S, se tienen los siguientes parametros donde los cuales se traducen en pines físicos del modulo. De tal manera, se tiene el parametro flt, que es el selector de filtro que trabaja en latencia normal (en bajo) y latencia baja (en alto) donde se usa la latencia normal, para la cual se implementa el pin en 0. El siguiente parametro, dmp, es un énfasis de control en frecuencia de 44.1KHz, el cual se deja desactivado teniendo en cuenta que la frecuencia puede variar. Posteriormente se tiene el parámetro fmt, el cual elige el formato de procesamiento de audio I2S (en bajo) o left justified (en alto), donde claramente se escoge la opción de I2S. Finalmente, se tiene el parámetro xmt, que activa un soft mute(en bajo) o lo desactiva(en alto), de lo cual se escoge la opción de desactivarlo.
+
+
+### Submodulo I2S
+
+Este es submodulo principal del DAC, donde se describe la lógica combinacional y secuencial, se hace el llenado de memoria, se realiza la serialización de los datos que vienen del Software y se tienen las maquinas de estado. 
