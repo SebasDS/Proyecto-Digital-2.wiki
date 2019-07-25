@@ -40,7 +40,7 @@ Este es submodulo principal del DAC, donde se describe la lógica combinacional 
 
 En la lógica combinacional del submodulo I2S se describen los funcionamientos de los flancos de carga de bit, buffer y muestreo, los cuales se ven como "enables". El enable de carga de bit se activa cuando el contador de reloj del bck desborde al estar contando hasta el valor máximo del reloj bck en los canales; el enable de la carga de buffer se activa cuando el contador de palabra desborde el tamaño de la palabra y el finalmente el enable de la carga de muestreo se activa cuando el selector de palabra se desborde el tamaño de la palabra en los dos canales y el enable de la carga de bit esté activo. Posteriormente se decide en qué canal se van a cargar los datos con el selector de palabra y el ancho de palabra. El diagrama de bloques combinacional del modulo DAC se puede visualizar en la siguiente figura.
 
-![comb](https://github.com/SebasDS/Proyecto-Digital-2/issues/6)
+![comb](https://github.com/SebasDS/Proyecto-Digital-2/issues/6#issue-472721078)
 
 #### Lógica secuencial
 
