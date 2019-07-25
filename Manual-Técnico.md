@@ -34,4 +34,4 @@ En este modulo se realiza la configuración inicial del modulo DAC donde, tenien
 
 ### Submodulo I2S
 
-Este es submodulo principal del DAC, donde se describe la lógica combinacional y secuencial, se hace el llenado de memoria, se realiza la serialización de los datos que vienen del Software y se tienen las maquinas de estado. 
+Este es submodulo principal del DAC, donde se describe la lógica combinacional y secuencial, se hace el llenado de memoria, se realiza la serialización de los datos que vienen del Software y se tienen las máquinas de estado. Los parametros del submodulo son: width_word, que es una señal de 6 bits para codificación en 16 o 32; bck, que es el reloj principal del modulo, que se calcula como la razón del reloj de la FPGA (100MHz) y la frecuencia muestreo por 2(dos canales, izquierdo y derecho) por 16(tamaño de palabra), para lo cual se tiene una señal de 7 bits. El siguiente parámetro es el reloj scl, que es un reloj que pide especificamente el modulo para realizar un control de la señal a traves de un filtro FIR, el cual se calcula por una tabla de factores que brinda el datasheet según el muestreo, donde la señal es de 5 bits. 
