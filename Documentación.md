@@ -6,3 +6,4 @@ El proyecto corresponde a la implementación de un dispositivo reproductor de ar
 
 El proyecto cuenta con los siguientes elementos.
 
+https://user-images.githubusercontent.com/50490584/61844222-4212c600-ae64-11e9-9668-bca728f43f72.jpeg
