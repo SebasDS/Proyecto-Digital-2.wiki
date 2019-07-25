@@ -13,7 +13,7 @@ Una vez inicializado el programa queda en espera, cuando se presiona el botón d
 
 # Descripción del SoC
 
-El System on Chip requiere de algunos periféricos para su funcionamiento, algunos son cargados directamente de la librería proporcionada por Litex a excepción del I2S, este último fue construido específicamente para este proyecto. Remítase al Manual Técnico para ampliar la descripción interna del SoC y sus correspondientes periféricos. A continuación se introduce el uso de cada uno de ellos.
+El System on Chip requiere de algunos periféricos para su funcionamiento, algunos son cargados directamente de la librería proporcionada por Litex a excepción del I2S, este último fue construido específicamente para este proyecto. Remítase al [Manual Técnico](https://github.com/SebasDS/Proyecto-Digital-2/wiki/Manual-T%C3%A9cnico) para ampliar la descripción interna del SoC y sus correspondientes periféricos. A continuación se introduce el uso de cada uno de ellos.
 
 ## UART
 Este periférico tiene como función cargar el Software en la BIOS, la implementación es incluida automáticamente por Litex al usar el LM32 como procesador.
@@ -28,12 +28,15 @@ Este periférico se utiliza para la lectura del Botón que inicia la reproducci�
 
 Este periférico se usa como protocolo de comunicación para enviar los datos de audio hacia el DAC PCM5102. Es construido desde cero. Requiere como información de inicialización un divisor de frecuencia para los datos, 35 por defecto; un divisor de frecuencia para el filtro digital, 9 por defecto y un tamaño en bits por muestra, 16 por defecto.
 
+# Compilación del Software
 
-Poner fotos de la LCD y una breve descripción
+## Procesamiento del archivo wav
 
-Poner fotos del I2S y una breve descripción 
+Como primer paso se debe ubicar el archivo de audio wav que se quiera reproducir en la carpeta firmware, una vez alli por  consola se debe compilar el archivo song_load.py para que éste cree aquí mismo un archivo .h con el mismo nombre del audio .wav. Posteriormente este nuevo archivo se debe colocar dentro de la carpeta build/software/include/. En el i2s.c se debe hacer el "include" del nuevo archivo creado.
 
-Poner funcionamiento de acuerdo a como quede mañana en la noche
+`#include <name_audio.h>`
 
-Poner periféricos que se usen al final de todo 
+## Reproducción del Audio
+
+
 
