@@ -19,4 +19,4 @@ Para el GPIO ...
 
 ## I2S
 
-El modulo DAC para el audio se controla a partir del protocolo I2S y se le envían datos por medio del Software. Específicamente, el modulo de audio es un decodificador PCM5102 para lo cual 
+El modulo DAC para el audio se controla a partir del protocolo I2S y se le envían datos por medio del Software. Específicamente, el modulo de audio es un decodificador PCM5102 con sonido estero y funcionamiento en 16,24 o 32 bits. El funcionamiento de este 
