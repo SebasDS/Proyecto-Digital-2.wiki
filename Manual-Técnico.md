@@ -11,11 +11,11 @@ El procesador que se usa para el SoC es un soft-processor LM32 el cual funciona 
 
 # Periféricos
 
-Como se mencionó anteriormente, el SoC consta de 5 periféricos los cuales se manejan por medio de protocolos. Algunos de los periféricos que se manejan ya vienen incluidos en las librerías de Litex; el timer, el SPI y la UART se pueden implementar importándolos desde las librerías de Litex. No obstante, el periférico GIPO (botones) y el I2S se deben hacer para su imlementación. A continuación se analizan estos periféricos que debieron ser creados.
+Como se mencionó anteriormente, el SoC consta de 5 periféricos los cuales se manejan por medio de protocolos. Algunos de los periféricos que se manejan ya vienen incluidos en las librerías de Litex; el timer, el SPI y la UART se pueden implementar importándolos desde las librerías de Litex. No obstante, el periférico GIPO (botones) y el I2S se deben hacer para su implementación. A continuación se analizan estos periféricos que debieron ser creados.
 
 ## GPIO 
 
-Para el GPIO ...
+A partir del periférico GPIO proporcionado por Litex, se usa el módulo de GPI para recibir la información del boton "Play" que activa la reproducción del audio.
 
 ## I2S
 
