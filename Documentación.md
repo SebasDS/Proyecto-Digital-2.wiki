@@ -6,4 +6,11 @@ El proyecto corresponde a la implementación de un dispositivo reproductor de ar
 
 El proyecto cuenta con los siguientes elementos.
 
-![LCD](https://user-images.githubusercontent.com/50490584/61844222-4212c600-ae64-11e9-9668-bca728f43f72.jpeg)
+Poner fotos de la LCD y una breve descripción
+
+Poner fotos del I2S y una breve descripción 
+
+Poner funcionamiento de acuerdo a como quede mañana en la noche
+
+Poner periféricos que se usen al final de todo 
+
