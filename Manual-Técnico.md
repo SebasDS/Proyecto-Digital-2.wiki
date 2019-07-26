@@ -58,3 +58,7 @@ En la primera máquina de estados se lleva a cabo el proceso de guardar en las m
 ![FMS_1](https://user-images.githubusercontent.com/50490584/61930209-ba4fb900-af42-11e9-902d-798f16b4f6b5.png)
 
 #### Máquina de estados 2:
+
+En la segunda máquina de estados se establece la configuración de Hardware del periférico. El diagrama se puede observar a continuación:
+
+
