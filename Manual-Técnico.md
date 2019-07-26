@@ -55,4 +55,6 @@ La idea principal de las memorias es que mientras que una esté recibiendo los d
 
 En la primera máquina de estados se lleva a cabo el proceso de guardar en las memorias. Si las lecturas están activas, se guardan los datos en la memoria que diga el selector de memoria. Esto se puede observar en el siguiente diagrama de estados. 
 
+![FMS_1](https://user-images.githubusercontent.com/50490584/61930209-ba4fb900-af42-11e9-902d-798f16b4f6b5.png)
+
 #### Máquina de estados 2:
